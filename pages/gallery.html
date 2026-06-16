@@ -3,36 +3,33 @@
 <head>
     <meta charset="UTF-8">
     <title>Галерея Короля</title>
+    <!-- Підключаємо CSS із виходом на рівень вгору -->
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
 
-    <nav>
-        <a href="../index.html">Головна</a> | 
-        <b>Галерея</b> | 
-        <a href="contact.html">Зворотний зв'язок</a>
+    <nav class="nav-menu">
+        <a href="../index.html" class="nav-link">Головна</a> | 
+        <span class="nav-active">Галерея</span> | 
+        <a href="contact.html" class="nav-link">Зворотний зв'язок</a>
     </nav>
 
-    <hr>
+    <h1 class="main-title">Легендарні образи та моменти</h1>
+    <p style="text-align: center;">Музичні кліпи та виступи, які змінили поп-культуру назавжди.</p>
 
-    <h1>Легендарні образи та моменти</h1>
-    <p>Музичні кліпи та виступи, які змінили поп-культуру назавжди.</p>
-
-    <div>
-        <h3>Ера альбому Thriller (1982)</h3>
-        <img src="../photo/thriller.png" alt="Кліп Триллер" width="350">
+    <div class="gallery-card">
+        <h3 class="section-title">Ера альбому Thriller (1982)</h3>
+        <img src="../photo/thriller.jpg" alt="Кліп Триллер" class="gallery-img" width="350">
         <p><i>Знаменита червона шкіряна куртка з кліпу Thriller, який став революцією у світі музичного відео.</i></p>
     </div>
 
-    <br>
-
-    <div>
-        <h3>Фірмовий танець</h3>
-        <img src="../photo/dance.png" alt="Майкл Джексон у танці" width="350">
+    <div class="gallery-card">
+        <h3 class="section-title">Фірмовий танець</h3>
+        <img src="../photo/dance.jpg" alt="Майкл Джексон у танці" class="gallery-img" width="350">
         <p><i>Виконання знаменитої «місячної ходи» (Moonwalk) на сцені.</i></p>
     </div>
 
-    <hr>
-    <footer>
+    <footer class="site-footer">
         <p>&copy; 2026 Сторінка-пам'яті Майкла Джексона.</p>
     </footer>
 

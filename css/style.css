@@ -1,0 +1,146 @@
+/* Загальні стилі для всього сайту (шрифти, колір фону) */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f4f6f9; /* Світло-сірий приємний фон */
+    color: #333333; /* Темно-сірий текст для кращого читання */
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+/* Стилізація навігаційного меню */
+.nav-menu {
+    background-color: #1a1a1a; /* Темний елегантний фон */
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.nav-link {
+    color: #ffffff;
+    text-decoration: none; /* Прибираємо підкреслення */
+    font-weight: bold;
+    margin: 0 15px;
+}
+
+.nav-link:hover {
+    color: #ffcc00; /* Золотий колір при наведенні курсору */
+}
+
+.nav-active {
+    color: #ffcc00;
+    font-weight: bold;
+    margin: 0 15px;
+}
+
+/* Головні заголовки */
+.main-title {
+    color: #1a1a1a;
+    text-align: center;
+    font-size: 2.5em;
+    margin-top: 30px;
+}
+
+.section-title {
+    color: #1a1a1a;
+    border-left: 5px solid #ffcc00; /* Золота лінія ліворуч від заголовка */
+    padding-left: 10px;
+    margin-top: 30px;
+}
+
+/* Головне фото та картки галереї */
+.profile-img {
+    display: block;
+    margin: 20px auto; /* Центрування зображення */
+    border: 5px solid #ffffff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2); /* Красива тінь */
+    border-radius: 10px;
+}
+
+.gallery-card {
+    background-color: #ffffff;
+    padding: 15px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.gallery-img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
+
+/* Стилізація списків */
+.skills-list {
+    background-color: #ffffff;
+    padding: 20px 40px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+/* Стилізація таблиць */
+.albums-table {
+    width: 100%;
+    border-collapse: collapse; /* Прибираємо подвійні рамки */
+    margin-top: 15px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.albums-table th {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    padding: 12px;
+    text-align: left;
+}
+
+.albums-table td {
+    padding: 12px;
+    border-bottom: 1px solid #dddddd;
+}
+
+/* Стилізація форм зворотного зв'язку */
+.feedback-form {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    max-width: 500px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-input, .form-textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Щоб падінги не виходили за межі екрана */
+}
+
+.submit-btn {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.submit-btn:hover {
+    background-color: #ffcc00;
+    color: #1a1a1a;
+}
+
+/* Підвал сайту */
+.site-footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    color: #666666;
+    font-size: 0.9em;
+}

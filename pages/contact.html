@@ -3,46 +3,50 @@
 <head>
     <meta charset="UTF-8">
     <title>Контакти та зв'язок</title>
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 <body>
 
-    <nav>
-        <a href="../index.html">Головна</a> | 
-        <a href="gallery.html">Галерея</a> | 
-        <b>Зворотний зв'язок</b>
+    <nav class="nav-menu">
+        <a href="../index.html" class="nav-link">Головна</a> | 
+        <a href="gallery.html" class="nav-link">Галерея</a> | 
+        <span class="nav-active">Зворотний зв'язок</span>
     </nav>
 
-    <hr>
-
-    <h1>Офіційні ресурси Майкла Джексона</h1>
-    <p>Дізнатися більше про творчість та спадщину артиста можна тут:</p>
-
-    <ul>
+    <h1 class="main-title">Офіційні ресурси Майкла Джексона</h1>
+    
+    <ul class="skills-list">
         <li><b>Офіційний сайт:</b> <a href="https://www.michaeljackson.com" target="_blank">michaeljackson.com</a></li>
         <li><b>YouTube канал:</b> <a href="https://www.youtube.com/michaeljackson" target="_blank">Michael Jackson Official</a></li>
     </ul>
 
-    <h2>Напишіть листа у фан-клуб</h2>
-    <p>Залиште свої враження від творчості Короля поп-музики:</p>
+    <h2 class="section-title">Напишіть листа у фан-клуб</h2>
     
-    <form>
-        <label for="fan-name">Ваше ім'я або нікнейм:</label><br>
-        <input type="text" id="fan-name" required><br><br>
+    <form class="feedback-form">
+        <div class="form-group">
+            <label for="fan-name">Ваше ім'я або нікнейм:</label>
+            <input type="text" id="fan-name" class="form-input" required>
+        </div>
 
-        <label for="fan-email">Ваш Email:</label><br>
-        <input type="email" id="fan-email" required><br><br>
+        <div class="form-group">
+            <label for="fan-email">Ваш Email:</label>
+            <input type="email" id="fan-email" class="form-input" required>
+        </div>
 
-        <label for="fav-song">Ваша улюблена пісня Майкла:</label><br>
-        <input type="text" id="fav-song" placeholder="Наприклад, Billie Jean"><br><br>
+        <div class="form-group">
+            <label for="fav-song">Ваша улюблена пісня Майкла:</label>
+            <input type="text" id="fav-song" class="form-input" placeholder="Наприклад, Billie Jean">
+        </div>
 
-        <label for="letter">Ваше повідомлення:</label><br>
-        <textarea id="letter" rows="5" cols="40" placeholder="Чому вам подобається його музика..."></textarea><br><br>
+        <div class="form-group">
+            <label for="letter">Ваше повідомлення:</label>
+            <textarea id="letter" class="form-textarea" rows="5" placeholder="Чому вам подобається його музика..."></textarea>
+        </div>
 
-        <input type="submit" value="Надіслати листа">
+        <input type="submit" value="Надіслати листа" class="submit-btn">
     </form>
 
-    <hr>
-    <footer>
+    <footer class="site-footer">
         <p>&copy; 2026 Сторінка-пам'яті Майкла Джексона.</p>
     </footer>
 
